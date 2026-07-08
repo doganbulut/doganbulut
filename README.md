@@ -22,16 +22,6 @@ These days, I am especially interested in **persistent AI agents**: systems that
 - Exploring **agent orchestration, durable memory, and human-in-the-loop AI workflows**
 - Obsessed—in a healthy way—with making complicated products feel obvious
 
-## Selected work
-
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [aisys-dream](https://github.com/doganbulut/aisys-dream) | A language-agnostic memory optimizer that helps persistent coding agents learn from past sessions. | TypeScript · LLM workflows |
-| [Efficient Hermes Orchestrator](https://github.com/doganbulut/efficient-hermes-orchestrator) | A reusable skill for coordinating multi-agent engineering work while keeping judgment and verification centralized. | JavaScript · AI agents |
-| [GoldSilver Monitor](https://github.com/doganbulut/GoldSilver) | Real-time precious-metal monitoring with desktop/web interfaces, Telegram alerts, TTS, and Raspberry Pi support. | Python · Flask · Tkinter |
-| [cuttingoptim](https://github.com/doganbulut/cuttingoptim) | Experiments and tooling around cutting optimization—turning physical constraints into practical decisions. | C# · Optimization |
-| [PLC Framework](https://github.com/doganbulut/PLC-Framework) | Industrial automation experiments and reusable PLC integration foundations. | C# · PLC |
-
 ## How I think about software
 
 ```text
