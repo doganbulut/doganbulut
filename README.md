@@ -30,7 +30,7 @@ As a hands-on product builder, I embrace **"Vibe Coding"** methodologies—lever
 ### 🪟 WinforWeb (Parametric CAD/CAM Web UI)
 A cloud-ready, web-based parametric design application tailored for the PVC and Aluminum window manufacturing industry. Built with a highly optimized responsive UI to handle complex calculation rules, dynamic accessory databases, and hardware manufacturing catalogs.
 * **Status:** In User Acceptance Testing (UAT) / Production Preparation.
-* **Tech Stack:** Flutter, Tailwind CSS, Parametric CAD/CAM Logic, Custom Vector Canvas.
+* **Tech Stack:** Tailwind CSS, Parametric CAD/CAM Logic, Custom Vector Canvas.
 
 ### 📞 Voice & Chat Integration Gateway
 A high-throughput, production-deployed enterprise gateway bridges legacy telecom/CTI infrastructure with modern web channels and real-time streaming platforms.
